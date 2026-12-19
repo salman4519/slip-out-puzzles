@@ -1,5 +1,7 @@
 # Slip Out
 
+**Play it:** https://slip-out-puzzles.vercel.app
+
 A tap-to-escape puzzle game in a single HTML file. Tap a piece and it slides off the board the way it points, but only if its lane is clear. A blocked tap costs a heart.
 
 ## Games
@@ -22,4 +24,4 @@ npx serve .
 
 ## Deploy
 
-It's a static site: any static host works. On Vercel, import the repo with no framework preset and no build command.
+It's a static site: any static host works. This repo is connected to Vercel, so every push to `main` redeploys the live site automatically.
