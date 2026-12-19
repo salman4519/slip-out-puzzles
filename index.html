@@ -178,55 +178,66 @@ footer{display:flex;gap:10px;justify-content:center}
 .home h1{text-shadow:0 4px 0 #0004}
 @keyframes fadein{from{opacity:0}}
 /* ---------- no-scroll layout ---------- */
-html,body{height:100dvh}
+html,body{height:100%}
 .screen{overflow:hidden}
-.wrap{height:100%;min-height:0;padding:clamp(10px,2vh,18px) 16px clamp(12px,2.2vh,22px)}
+.wrap{height:100%;min-height:0;padding:clamp(10px,2svh,18px) 16px clamp(12px,2.2svh,22px)}
 .tr{display:flex;gap:8px}
 .hero{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:flex-start;padding:0;text-align:center}
-.brand{padding:clamp(2px,1.6vh,16px) 0 clamp(8px,2vh,20px)}
-.home h1{font-size:clamp(34px,7vh,60px)}
-.sub{font-size:clamp(14px,2vh,17px)}
-.cont{flex:none;padding:clamp(7px,1.3vh,12px) 12px}
-.c-ic,.c-ic svg{width:clamp(44px,7.6vh,68px);height:clamp(44px,7.6vh,68px)}
-.c-go{width:clamp(42px,6.4vh,54px);height:clamp(42px,6.4vh,54px)}
-.c-tx b{font-size:clamp(20px,3.2vh,26px)}
-.sec{flex:none;margin:clamp(10px,2.4vh,26px) 4px clamp(6px,1.2vh,12px)}
-.games{flex:1;min-height:0;grid-template-rows:repeat(3,minmax(0,1fr));gap:clamp(8px,1.4vh,14px)}
-.game{min-height:0;justify-content:center;padding:clamp(6px,1.2vh,16px) 10px;overflow:hidden}
-.game .gi{flex:1 1 0;min-height:30px;max-height:104px;height:auto;width:auto;max-width:80%;margin:0 0 clamp(2px,.8vh,8px)}
+.brand{padding:clamp(2px,1.6svh,16px) 0 clamp(8px,2svh,20px)}
+.home h1{font-size:clamp(34px,7svh,60px)}
+.sub{font-size:clamp(14px,2svh,17px)}
+.cont{flex:none;padding:clamp(7px,1.3svh,12px) 12px}
+.c-ic,.c-ic svg{width:clamp(44px,7.6svh,68px);height:clamp(44px,7.6svh,68px)}
+.c-go{width:clamp(42px,6.4svh,54px);height:clamp(42px,6.4svh,54px)}
+.c-tx b{font-size:clamp(20px,3.2svh,26px)}
+.sec{flex:none;margin:clamp(10px,2.4svh,26px) 4px clamp(6px,1.2svh,12px)}
+.games{flex:1;min-height:0;grid-template-rows:repeat(3,minmax(0,1fr));gap:clamp(8px,1.4svh,14px)}
+.game{min-height:0;justify-content:center;padding:clamp(6px,1.2svh,16px) 10px;overflow:hidden}
+.game .gi{flex:1 1 0;min-height:30px;max-height:104px;height:auto;width:auto;max-width:80%;margin:0 0 clamp(2px,.8svh,8px)}
 .game>b,.game>small,.game>.gbar,.game>.meta{flex:none}
-.games .game:last-child:nth-child(odd) .gi{flex:none;width:auto;height:clamp(44px,9.5vh,96px);max-width:none}
+.games .game:last-child:nth-child(odd) .gi{flex:none;width:auto;height:clamp(44px,9.5svh,96px);max-width:none}
 .games .game:last-child:nth-child(odd) .gi{margin:0}
-.game b{font-size:clamp(17px,2.7vh,24px)}
-.game small{font-size:clamp(12px,1.75vh,14px)}
-.gbar{margin-top:clamp(4px,1vh,10px)}
-.meta{margin-top:clamp(4px,.9vh,8px)}
+.game b{font-size:clamp(17px,2.7svh,24px)}
+.game small{font-size:clamp(12px,1.75svh,14px)}
+.gbar{margin-top:clamp(4px,1svh,10px)}
+.meta{margin-top:clamp(4px,.9svh,8px)}
 .sheet{position:fixed;inset:0;z-index:7;display:none;place-items:center;background:#0b0a22c4;backdrop-filter:blur(3px);padding:16px}
 .sheet.on{display:grid}
 .sheet .card{width:min(420px,100%);text-align:center}
 .sheet .how{margin:0}
 .sheet .steps{margin:16px 0 18px}
 .sheet .btn{width:100%}
-.levels .lvprog{flex:none;margin:clamp(6px,1.4vh,14px) 0 clamp(4px,.8vh,6px)}
-.levels .playbig{flex:none;margin:clamp(4px,.8vh,6px) auto clamp(10px,2vh,18px);min-height:clamp(46px,6.5vh,56px)}
-.grid{flex:1;min-height:0;grid-template-rows:repeat(4,minmax(0,1fr));gap:clamp(6px,1.2vh,10px)}
-.lv{aspect-ratio:auto;min-height:0;max-height:88px;height:100%;font-size:clamp(17px,2.8vh,22px)}
+.levels .lvprog{flex:none;margin:clamp(6px,1.4svh,14px) 0 clamp(4px,.8svh,6px)}
+.levels .playbig{flex:none;margin:clamp(4px,.8svh,6px) auto clamp(10px,2svh,18px);min-height:clamp(46px,6.5svh,56px)}
+.grid{flex:1;min-height:0;grid-template-rows:repeat(4,minmax(0,1fr));gap:clamp(6px,1.2svh,10px)}
+.lv{aspect-ratio:auto;min-height:0;max-height:88px;height:100%;font-size:clamp(17px,2.8svh,22px)}
 .grid{grid-template-rows:repeat(4,minmax(0,86px));align-content:center}
-.pager{flex:none;display:flex;align-items:center;justify-content:center;gap:16px;margin-top:clamp(8px,1.6vh,14px);color:var(--dim);font-weight:800}
+.pager{flex:none;display:flex;align-items:center;justify-content:center;gap:16px;margin-top:clamp(8px,1.6svh,14px);color:var(--dim);font-weight:800}
 .pager .btn:disabled{opacity:.3}
-@media(max-height:640px){.game small,.gbar,.sub{display:none}.brand{padding-bottom:8px}}
+@media(max-height:540px){.game small,.gbar,.sub{display:none}.brand{padding-bottom:8px}}
 @media(max-height:520px){.sec{display:none}.meta .st{display:none}}
 /* ---------- game list rows ---------- */
 .games{grid-template-columns:minmax(0,1fr);grid-template-rows:repeat(5,minmax(0,1fr))}
 .games .game,.games .game:last-child:nth-child(odd){grid-column:auto;display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-rows:auto auto auto;
-  column-gap:14px;align-content:center;align-items:center;justify-items:start;text-align:left;padding:clamp(6px,1.1vh,12px) 14px clamp(6px,1.1vh,12px) 12px;border-radius:22px}
-.games .game .gi,.games .game:last-child:nth-child(odd) .gi{grid-column:1;grid-row:1/4;flex:none;height:clamp(40px,8.2vh,74px);width:auto;max-width:none;margin:0}
+  column-gap:14px;align-content:center;align-items:center;justify-items:start;text-align:left;padding:clamp(6px,1.1svh,12px) 14px clamp(6px,1.1svh,12px) 12px;border-radius:22px}
+.games .game .gi,.games .game:last-child:nth-child(odd) .gi{grid-column:1;grid-row:1/4;flex:none;height:clamp(40px,8.2svh,74px);width:auto;max-width:none;margin:0}
 .games .game>b{grid-column:2;grid-row:1}
 .games .game>small{grid-column:2;grid-row:2}
-.games .game>.gbar,.games .game:last-child:nth-child(odd) .gbar{grid-column:2;grid-row:3;width:100%;margin:clamp(4px,.9vh,8px) 0 0}
+.games .game>.gbar,.games .game:last-child:nth-child(odd) .gbar{grid-column:2;grid-row:3;width:100%;margin:clamp(4px,.9svh,8px) 0 0}
 .games .game>.meta,.games .game:last-child:nth-child(odd) .meta{grid-column:3;grid-row:1/4;flex-direction:column;align-items:flex-end;justify-content:center;margin:0;gap:5px}
 .games .game>.new{position:static;grid-column:2;grid-row:1;justify-self:end}
-@media(max-height:640px){.games .game>small{display:none}}
+@media(max-height:540px){.games .game>small{display:none}}
+/* ---------- phone fit ---------- */
+.screen{height:100svh;bottom:auto}
+.games .game .gi,.games .game:last-child:nth-child(odd) .gi{height:clamp(34px,8.4svh,62px);max-height:none;min-height:0;width:auto;aspect-ratio:1}
+.games{gap:clamp(6px,1.2svh,12px)}
+.games .game,.games .game:last-child:nth-child(odd){padding:clamp(6px,1svh,10px) 12px clamp(6px,1svh,10px) 10px;column-gap:12px}
+.game b .new{position:static;display:inline-block;vertical-align:middle;margin-left:8px;font-size:11px;padding:0 6px;line-height:18px;transform:translateY(-2px)}
+.game b .new[hidden]{display:none}
+.games .game>.meta{gap:4px}
+.games .game .pill{font-size:13px;padding:1px 9px}
+@media(max-height:760px){.games .game>.gbar{display:none}.sub{display:none}.brand{padding:4px 0 12px}.home h1{font-size:clamp(32px,6.4svh,48px)}.sec{margin:12px 4px 8px}}
+@media(max-height:600px){.games .game>small{display:none}.c-tx span{display:none}}
 @keyframes pop{from{transform:scale(.7);opacity:0}}
 @keyframes enter{from{opacity:0;transform:translateY(16px)}}
 @keyframes drop{from{transform:translateY(-60px);opacity:0}}
@@ -261,18 +272,18 @@ html,body{height:100dvh}
       </button>
       <div class="sec"><h3>All games</h3><span id="secSub">5 puzzles</span></div>
       <div class="games">
-        <button class="game" data-m="arrows" aria-label="Play Arrows" style="--tc:#4b46b8"><span class="new" id="new-arrows" hidden>New</span>
+        <button class="game" data-m="arrows" aria-label="Play Arrows" style="--tc:#4b46b8">
           <svg class="gi" viewBox="0 0 100 100" aria-hidden="true">
             <rect width="100" height="100" rx="24" fill="#3a3690"/><rect x="4" y="4" width="92" height="88" rx="21" fill="#4b46b8"/>
             <g fill="none" stroke="#efeeff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
               <path d="M22 78V40h26V22h22"/><path d="M62 14l10 8-10 8"/><path d="M78 80H52V58"/><path d="M44 64l8-8 8 8"/>
             </g>
           </svg>
-          <b>Arrows</b><small>Untangle bendy lines</small>
+          <b>Arrows<span class="new" id="new-arrows" hidden>New</span></b><small>Untangle bendy lines</small>
           <span class="gbar" title="Progress through this set of 20 levels"><i id="gb-arrows"></i></span>
           <span class="meta"><span class="pill" id="lv-arrows">Level 1</span><span class="pill st" id="st-arrows">★ 0</span></span>
         </button>
-        <button class="game" data-m="traffic" aria-label="Play Traffic" style="--tc:#2a92b8"><span class="new" id="new-traffic" hidden>New</span>
+        <button class="game" data-m="traffic" aria-label="Play Traffic" style="--tc:#2a92b8">
           <svg class="gi" viewBox="0 0 100 100" aria-hidden="true">
             <rect width="100" height="100" rx="24" fill="#1f6f8f"/><rect x="4" y="4" width="92" height="88" rx="21" fill="#2a92b8"/>
             <rect x="14" y="16" width="48" height="22" rx="8" fill="#ff5d73"/><rect x="14" y="16" width="48" height="7" rx="4" fill="#fff" opacity=".35"/>
@@ -282,11 +293,11 @@ html,body{height:100dvh}
             <rect x="14" y="48" width="44" height="22" rx="8" fill="#2fd39a"/>
             <path d="M48 59H26m6-6-6 6 6 6" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
-          <b>Traffic</b><small>Drive the cars out</small>
+          <b>Traffic<span class="new" id="new-traffic" hidden>New</span></b><small>Drive the cars out</small>
           <span class="gbar" title="Progress through this set of 20 levels"><i id="gb-traffic"></i></span>
           <span class="meta"><span class="pill" id="lv-traffic">Level 1</span><span class="pill st" id="st-traffic">★ 0</span></span>
         </button>
-        <button class="game" data-m="mystery" aria-label="Play Mystery" style="--tc:#8a5470"><span class="new" id="new-mystery" hidden>New</span>
+        <button class="game" data-m="mystery" aria-label="Play Mystery" style="--tc:#8a5470">
           <svg class="gi" viewBox="0 0 100 100" aria-hidden="true">
             <rect width="100" height="100" rx="24" fill="#4a2f3f"/><rect x="4" y="4" width="92" height="88" rx="21" fill="#6b4458"/>
             <rect x="12" y="44" width="40" height="40" rx="5" fill="#8a5a2e"/><rect x="12" y="40" width="40" height="36" rx="5" fill="#d0914f"/>
@@ -296,11 +307,11 @@ html,body{height:100dvh}
             <rect x="68" y="18" width="6" height="42" fill="#ffc23d"/><rect x="54" y="32" width="34" height="6" fill="#ffc23d"/>
             <circle cx="71" cy="35" r="9" fill="#fff"/><text x="71" y="41" font-size="16" fill="#5a3fd0" font-family="Baloo 2,sans-serif" font-weight="800" text-anchor="middle">?</text>
           </svg>
-          <b>Mystery</b><small>Unwrap hidden boxes</small>
+          <b>Mystery<span class="new" id="new-mystery" hidden>New</span></b><small>Unwrap hidden boxes</small>
           <span class="gbar" title="Progress through this set of 20 levels"><i id="gb-mystery"></i></span>
           <span class="meta"><span class="pill" id="lv-mystery">Level 1</span><span class="pill st" id="st-mystery">★ 0</span></span>
         </button>
-        <button class="game" data-m="dock" aria-label="Play Dock" style="--tc:#1f6fa3"><span class="new" id="new-dock" hidden>New</span>
+        <button class="game" data-m="dock" aria-label="Play Dock" style="--tc:#1f6fa3">
           <svg class="gi" viewBox="0 0 100 100" aria-hidden="true">
             <rect width="100" height="100" rx="24" fill="#124a70"/><rect x="4" y="4" width="92" height="88" rx="21" fill="#1f6fa3"/>
             <path d="M14 30q5-4 10 0t10 0M60 22q5-4 10 0t10 0M52 52q5-4 10 0t10 0" stroke="#ffffff40" stroke-width="3" fill="none" stroke-linecap="round"/>
@@ -308,18 +319,18 @@ html,body{height:100dvh}
             <path d="M88 58H54l-12 9 12 9h34z" fill="#1d7fae"/><path d="M85 61H56l-8 6 8 6h29z" fill="#3ec1ff"/><rect x="67" y="63" width="13" height="8" rx="2" fill="#fff"/>
             <rect x="10" y="80" width="80" height="9" rx="4" fill="#7a5233"/>
           </svg>
-          <b>Dock</b><small>Moor &amp; match boats</small>
+          <b>Dock<span class="new" id="new-dock" hidden>New</span></b><small>Moor &amp; match boats</small>
           <span class="gbar" title="Progress through this set of 20 levels"><i id="gb-dock"></i></span>
           <span class="meta"><span class="pill" id="lv-dock">Level 1</span><span class="pill st" id="st-dock">★ 0</span></span>
         </button>
-        <button class="game" data-m="rush" aria-label="Play Rush" style="--tc:#de4458"><span class="new" id="new-rush" hidden>New</span>
+        <button class="game" data-m="rush" aria-label="Play Rush" style="--tc:#de4458">
           <svg class="gi" viewBox="0 0 100 100" aria-hidden="true">
             <rect width="100" height="100" rx="24" fill="#9c2c3b"/><rect x="4" y="4" width="92" height="88" rx="21" fill="#de4458"/>
             <rect x="42" y="12" width="16" height="9" rx="3" fill="#fff"/><path d="M71 26l6-6" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
             <circle cx="50" cy="54" r="27" fill="#ffffff22" stroke="#fff" stroke-width="7"/>
             <path d="M50 54V38M50 54l11 7" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
           </svg>
-          <b>Rush</b><small>Arrows against the clock</small>
+          <b>Rush<span class="new" id="new-rush" hidden>New</span></b><small>Arrows against the clock</small>
           <span class="gbar" title="Progress through this set of 20 levels"><i id="gb-rush"></i></span>
           <span class="meta"><span class="pill" id="lv-rush">Level 1</span><span class="pill st" id="st-rush">★ 0</span></span>
         </button>
